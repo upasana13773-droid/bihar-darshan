@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bihar Darshan Tour and Travels</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; margin: 0; background-color: #f8f9fa; color: #333; }
+
+    header { background: linear-gradient(to right, #ffb703, #fb8500); color: #fff; text-align: center; padding: 50px 20px 30px; }
+    header img { width: 140px; height: 140px; border-radius: 50%; border: 4px solid #fff; object-fit: cover; margin-bottom: 15px; }
+
+    nav { background-color: #023047; text-align: center; padding: 12px 0; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: 600; }
+
+    .hero { background-image: url('https://images.unsplash.com/photo-1526779259212-939e64788e3c?auto=format&fit=crop&w=1600&q=80'); background-size: cover; padding: 80px 20px; color: white; text-align: center; }
+
+    section { padding: 40px 20px; max-width: 1100px; margin: auto; }
+    .section-box { background: #fff; border-radius: 10px; padding: 25px; margin-top: 25px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+    h2 { color: #fb8500; border-bottom: 3px solid #ffb703; padding-bottom: 5px; }
+
+    #map iframe { width:100%; height:350px; border:0; border-radius:10px; }
+
+    footer { background-color:#023047; color:#fff; text-align:center; padding:15px; margin-top:40px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img id="site-logo" src="logo.jpg" alt="Bihar Darshan Tour and Travels Logo">
+    <h1>Bihar Darshan Tour and Travels</h1>
+    <p>Discover the Heritage • Experience the Journey</p>
+    <input type="file" id="logo-input" accept="image/*" style="display:none;">
+    <label id="logo-upload" for="logo-input" style="background:#fff;color:#fb8500;padding:6px 12px;border-radius:5px;font-weight:600;cursor:pointer;margin-top:10px;display:inline-block;">Change Logo</label>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#tours">Tours</a>
+    <a href="#booking">Book Now</a>
+    <a href="#offers">Offers</a>
+    <a href="#dashboard-section">Dashboard</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h2>Explore Bihar with Comfort & Culture</h2>
+    <p>We make every journey memorable — from Bodh Gaya to Rajgir and beyond.</p>
+  </div>
+
+  <section id="tours" class="section-box">
+    <h2>Popular Tour Packages</h2>
+    <ul>
+      <li>Bodh Gaya Spiritual Tour</li>
+      <li>Rajgir & Nalanda Heritage Circuit</li>
+      <li>Patna City Sightseeing</li>
+      <li>Vaishali Buddhist Trail</li>
+    </ul>
+  </section>
+
+  <section id="booking" class="section-box">
+    <h2>Book Your Trip (24/7)</h2>
+    <form id="booking-form">
+      <input type="text" id="name" placeholder="Your Full Name" required>
+      <input type="text" id="phone" placeholder="Phone Number" required>
+      <input type="text" id="destination" placeholder="Destination" required>
+      <input type="date" id="date" required>
+      <button type="submit">Confirm Booking</button>
+    </form>
+  </section>
+
+  <section id="dashboard-section" class="section-box">
+    <h2>User Login / Dashboard</h2>
+    <form id="login-form">
+      <input type="text" id="username" placeholder="Username" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <button type="button" onclick="loginUser()">Login</button>
+      <button type="button" onclick="registerUser()">Register</button>
+    </form>
+
+    <div id="dashboard" style="display:none; background:#fdf6e4; padding:20px; border-radius:8px;">
+      <h3>Welcome, <span id="user-name"></span> 👋</h3>
+      <p>Your recent bookings will appear below.</p>
+      <div id="user-booking-details"></div>
+      <button onclick="logoutUser()">Logout</button>
+    </div>
+  </section>
+
+  <section id="offers" class="section-box">
+    <h2>Exclusive Offers</h2>
+    <p>🎉 Winter Discount: 10% off all Patna City tours!</p>
+    <p>🚗 Free airport pickup for bookings above ₹5000.</p>
+  </section>
+
+  <section id="contact" class="section-box">
+    <h2>Contact Us</h2>
+    <p><strong>📞 Phone:</strong> 7903917540, 9504285832</p>
+    <p><strong>📱 WhatsApp:</strong> 7903917540</p>
+    <p><strong>📧 Email:</strong> <a href="mailto:sk0536262@gmail.com">sk0536262@gmail.com</a></p>
+    <p><strong>📍 Address:</strong> Suruchi Kirana Store, Near Holy Faith School, West Ram Krishna Nagar, Patna — 800027</p>
+  </section>
+
+  <section id="map" class="section-box">
+    <h2>Find Us on Map</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3568.3049683791624!2d85.1786!3d25.5874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed5854bbddd7e9%3A0xf02cd30f082e9f65!2sRam%20Krishna%20Nagar%2C%20Patna!5e0!3m2!1sen!2sin!4v1700000000000" allowfullscreen loading="lazy"></iframe>
+  </section>
+
+  <footer>
+    © 2025 Bihar Darshan Tour and Travels | Designed with ❤ for Bihar Tourism
+  </footer>
+
+  <!-- ✅ WhatsApp Floating Button -->
+  <a href="https://wa.me/7903917540" target="_blank" style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:12px 18px; border-radius:50px; font-size:16px; text-decoration:none; box-shadow:0 4px 10px rgba(0,0,0,0.3);">Chat on WhatsApp</a>
+
+  <script>
+    document.getElementById('logo-input').addEventListener('change', function(event) {
+      const file = event.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+          document.getElementById('site-logo').src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+
+    function registerUser() {
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+      if (localStorage.getItem(user)) {
+        alert("User already exists! Try logging in.");
+      } else {
+        localStorage.setItem(user, pass);
+        alert("Registration successful! You can now log in.");
+      }
+    }
+
+    function loginUser() {
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+      const saved = localStorage.getItem(user);
+      if (saved && saved === pass) {
+        document.getElementById("login-form").style.display = "none";
+        document.getElementById("dashboard").style.display = "block";
+        document.getElementById("user-name").textContent = user;
+      } else {
+        alert("Invalid username or password");
+      }
+    }
+
+    function logoutUser() {
+      document.getElementById("login-form").style.display = "block";
+      document.getElementById("dashboard").style.display = "none";
+      document.getElementById("user-name").textContent = "";
+      document.getElementById("username").value = "";
+      document.getElementById("password").value = "";
+    }
+
+    // Booking form submit
+    document.getElementById("booking-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      const phone = document.getElementById("phone").value;
+      const destination = document.getElementById("destination").value;
+      const date = document.getElementById("date").value;
+      alert(Thank you, ${name}! Your booking for ${destination} on ${date} is confirmed.);
+      this.reset();
+    });
+  </script>
+</body>
+</html>
